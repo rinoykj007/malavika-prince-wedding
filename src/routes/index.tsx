@@ -55,7 +55,7 @@ export const Route = createFileRoute("/")({
 // Wedding ceremony: Friday, 29 January 2027, muhurtham 10:30 AM IST
 const WEDDING_DATE = new Date("2027-01-29T10:30:00+05:30").getTime();
 
-const CONTACT_PHONE = "9605019992";
+const CONTACT_PHONES = ["9188001317", "8848535264"];
 const WEDDING_EVENTS = [
   {
     key: "ceremony",
@@ -363,8 +363,8 @@ const BIGDAY_CARDS = [
     day: "29",
     month: "Jan 2027",
     weekday: "Friday",
-    time: "Muhurtham 10:30 – 11:00 AM",
-    notes: ["Groom's party departs at 8:00 AM", "Welcoming the Groom at 10:00 AM"],
+    time: "Muhurtham between 10:30\u00a0–\u00a011:00\u00a0AM",
+    notes: ["Welcoming the Groom at 10:00 AM"],
   },
   {
     key: "reception",
@@ -639,7 +639,7 @@ function Index() {
       </style>
       <style>
         {
-          ".reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}.reveal.in{opacity:1;transform:none}@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}.k-footer{margin-top:80px;padding:64px 20px 36px;text-align:center;background:linear-gradient(180deg,#2b3358 0%,#1a2040 100%);color:#fff}.k-footer-word{font-family:'Instrument Serif',serif!important;font-size:clamp(44px,12vw,120px);line-height:1;color:#f3d9a4;letter-spacing:.5px}.k-footer-sub{margin:14px 0 26px;font-size:13px;letter-spacing:3px;text-transform:uppercase;color:#e66dba}.k-footer-links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 26px;margin-bottom:28px}.k-footer-links a{color:#ffffffcc;text-decoration:none;font-size:14px;padding-bottom:2px;border-bottom:1px solid transparent;transition:color .2s,border-color .2s}.k-footer-links a:hover{color:#f3d9a4;border-color:#f3d9a4}.k-footer-love{margin:0;font-size:12px;color:#ffffff80}.k-footer-love i{color:#e66dba;font-weight:900;font-style:normal}"
+          ".reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}.reveal.in{opacity:1;transform:none}@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}.k-footer{margin-top:80px;padding:64px 20px 36px;text-align:center;background:linear-gradient(180deg,#2b3358 0%,#1a2040 100%);color:#fff}.k-footer-word{font-family:'Instrument Serif',serif!important;font-size:clamp(44px,12vw,120px);line-height:1;color:#f3d9a4;letter-spacing:.5px}.k-footer-sub{display:table;margin:16px auto 26px;padding:10px 22px 10px 25px;border-radius:999px;background:linear-gradient(135deg,#f3d9a4,#ffe9bf);box-shadow:0 8px 24px rgba(243,217,164,.35);font-size:24px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:#1a2040}.k-footer-links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 26px;margin-bottom:28px}.k-footer-links a{color:#ffffffcc;text-decoration:none;font-size:14px;padding-bottom:2px;border-bottom:1px solid transparent;transition:color .2s,border-color .2s}.k-footer-links a:hover{color:#f3d9a4;border-color:#f3d9a4}.k-footer-love{margin:0;font-size:12px;color:#ffffff80}.k-footer-love i{color:#e66dba;font-weight:900;font-style:normal}"
         }
       </style>
       <style>
@@ -871,10 +871,10 @@ function Index() {
               {/* Couple photos */}
               <div className="items-center flex gap-3.5 justify-center mb-5 opacity-100 translate-y-0 [animation:0.8s_ease_1s_1_normal_both_running_fadeUp]">
                 <div className="items-center flex flex-col gap-[9px]">
-                  <div className="shrink-0 h-[94px] relative w-[94px] max-[420px]:h-[76px] max-[420px]:w-[76px]">
+                  <div className="shrink-0 h-[clamp(112px,33vw,172px)] w-[clamp(112px,33vw,172px)] relative">
                     <img
-                      className="border-[2.5px] border-solid border-[#9c6f22] rounded-[50%] shadow-[rgba(0,0,0,0.45)_0px_6px_24px,rgba(230,109,186,0.12)_0px_0px_0px_3px] block h-[94px] object-cover align-middle w-[94px] [object-position:center_top] max-[420px]:h-[76px] max-[420px]:w-[76px] max-w-none"
-                      src="/site-assets/photos/photo-4.jpeg"
+                      className="border-[2.5px] border-solid border-[#9c6f22] rounded-[50%] shadow-[rgba(0,0,0,0.45)_0px_6px_24px,rgba(230,109,186,0.12)_0px_0px_0px_3px] block h-full object-cover align-middle w-full max-w-none"
+                      src="/site-assets/photos/circle-malavika.jpeg"
                       alt="Malavika P Panayam"
                     />
                     <div className="border-[1.5px] border-solid border-[#9c6f22bf] rounded-[50%] inset-[-7px] absolute [animation:2.4s_ease-out_0s_infinite_normal_none_running_ringPulse]" />
@@ -885,10 +885,10 @@ function Index() {
                   &amp;
                 </div>
                 <div className="items-center flex flex-col gap-[9px]">
-                  <div className="shrink-0 h-[94px] relative w-[94px] max-[420px]:h-[76px] max-[420px]:w-[76px]">
+                  <div className="shrink-0 h-[clamp(112px,33vw,172px)] w-[clamp(112px,33vw,172px)] relative">
                     <img
-                      className="border-[2.5px] border-solid border-[#9c6f22] rounded-[50%] shadow-[rgba(0,0,0,0.45)_0px_6px_24px,rgba(230,109,186,0.12)_0px_0px_0px_3px] block h-[94px] object-cover align-middle w-[94px] [object-position:center_top] max-[420px]:h-[76px] max-[420px]:w-[76px] max-w-none"
-                      src="/site-assets/photos/photo-2.jpeg"
+                      className="border-[2.5px] border-solid border-[#9c6f22] rounded-[50%] shadow-[rgba(0,0,0,0.45)_0px_6px_24px,rgba(230,109,186,0.12)_0px_0px_0px_3px] block h-full object-cover align-middle w-full max-w-none"
+                      src="/site-assets/photos/circle-prince.jpeg"
                       alt="A.J Prince"
                     />
                     <div className="border-[1.5px] border-solid border-[#9c6f22bf] rounded-[50%] inset-[-7px] absolute [animation:2.4s_ease-out_0s_infinite_normal_none_running_ringPulse]" />
@@ -924,7 +924,7 @@ function Index() {
                       Time
                     </span>
                     <span className="ov-ti-t text-[#ffffffe0] text-[13px] font-medium tracking-[0.2px]">
-                      Muhurtham 10:30 AM – 11 AM
+                      Muhurtham<br />between<br /><span className="whitespace-nowrap">10:30 AM – 11 AM</span>
                     </span>
                   </div>
                   <div className="border-l border-solid border-l-[#9c6f2266] flex flex-1 flex-col gap-1 py-[11px] px-2.5">
@@ -1079,7 +1079,6 @@ function Index() {
                 ["#happycouples", "Happy Couple", "fa-heart"],
                 ["#whenandwhere", "When & Where", "fa-map-marker-alt"],
                 ["#gallery", "Gallery", "fa-images"],
-                ["#video", "Video", "fa-video"],
                 ["#rsvp", "RSVP", "fa-envelope-open-text"],
               ].map(([href, label, icon]) => (
                 <a
@@ -1307,9 +1306,19 @@ function Index() {
               </div>
             </div>
             <a
-              className="scrollbar-icon bottom-5 text-site-import-accent h-[68px] left-1/2 ml-[-72px] outline-0! absolute underline duration-300 w-36 z-100 [background-size:144px_auto] hover:text-[#0a58ca]"
+              className="absolute bottom-4 left-1/2 z-100 flex -translate-x-1/2 flex-col items-center gap-1.5 no-underline!"
               href="#happycouples"
-            />
+              aria-label="Scroll to the next section"
+            >
+              <span className="flex h-12 w-12 items-center justify-center rounded-full bg-white text-[#6d1a2b] shadow-[0_4px_16px_rgba(0,0,0,0.45)] motion-safe:animate-bounce">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="m6 14 6-6 6 6" />
+                </svg>
+              </span>
+              <span className="text-[11px] font-semibold uppercase tracking-[2px] text-white whitespace-nowrap [text-shadow:0_1px_4px_rgba(0,0,0,0.9)]">
+                Swipe up
+              </span>
+            </a>
           </section>
           <div>
             <section
@@ -1339,7 +1348,7 @@ function Index() {
                     <div className="propic rounded-[50%] inline-block h-[300px] mb-[45px] relative w-[300px]">
                       <img
                         className="rounded-[50%] h-full object-cover align-middle w-full max-w-none"
-                        src="/site-assets/photos/photo-4.jpeg"
+                        src="/site-assets/photos/card-malavika.jpeg"
                         alt="Malavika P Panayam"
                       />
                     </div>
@@ -1347,7 +1356,7 @@ function Index() {
                       <SplitText text="Malavika P Panayam" by="char" />
                     </h4>
                     <p className="text-[16px] leading-7 m-0 p-0 text-[#434343]">
-                      <SplitText text="Daughter of Sri. R.B. Pramode Panayam and Smt. Kala Rani T.S, Jaya Bhavan, Panayam, Pooyappally P.O, Kollam - 691537" />
+                      <SplitText text="Daughter of Sri. R.B. Pramode Panayam and Smt. Kala Rani T.S. Granddaughter of Late Sri. P.K Sukumaran & Late Smt. Thulasi Bai and Sri. R Balakrishnan (R.B Panayam) & Late Smt. Chellamma" />
                     </p>
                   </div>
                   <div className="shrink-0 mt-(--bs-gutter-y) max-w-full pl-[calc(var(--bs-gutter-x)_*_.5)] pr-[calc(var(--bs-gutter-x)_*_.5)] w-full hidden invisible min-[992px]:flex-none min-[992px]:w-1/6 xl:block xl:visible">
@@ -1361,7 +1370,7 @@ function Index() {
                     <div className="propic rounded-[50%] inline-block h-[300px] mb-[45px] relative w-[300px]">
                       <img
                         className="rounded-[50%] h-full object-cover align-middle w-full max-w-none"
-                        src="/site-assets/photos/photo-2.jpeg"
+                        src="/site-assets/photos/card-prince.jpeg"
                         alt="A.J Prince"
                       />
                     </div>
@@ -1479,7 +1488,7 @@ function Index() {
 .k-ev-day{font-family:'Instrument Serif',serif;font-size:68px;line-height:1;color:#f3d9a4}
 .k-ev-month{text-align:left;font-size:12px;letter-spacing:2px;line-height:1.7;text-transform:uppercase;color:#ffffffcc}
 .k-ev-month b{display:block;font-size:15px;letter-spacing:3px;color:#fff;font-weight:600}
-.k-ev-time{display:inline-block;margin-bottom:18px;padding:6px 16px;border:1px solid rgba(243,217,164,.5);border-radius:20px;font-size:13px;font-weight:600;color:#f3d9a4}
+.k-ev-time{display:inline-flex;align-items:center;justify-content:center;gap:2px;white-space:nowrap;margin-bottom:18px;padding:7px 12px;border:1px solid rgba(243,217,164,.5);border-radius:20px;font-size:clamp(11px,3.4vw,13px);font-weight:600;color:#f3d9a4}
 .k-ev-info{margin:0 0 20px;font-size:14px;line-height:1.7;color:#ffffffcc}
 .k-ev-info i{margin-right:8px;color:#f3d9a4}
 .k-ev-info a{color:inherit;text-decoration:none}
@@ -1571,7 +1580,13 @@ function Index() {
                         >
                           <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z" />
                         </svg>
-                        <a href={`tel:+91${CONTACT_PHONE}`}>+91 {CONTACT_PHONE}</a>
+                        <span>
+                          {CONTACT_PHONES.map((p) => (
+                            <a key={p} className="block" href={`tel:+91${p}`}>
+                              +91 {p}
+                            </a>
+                          ))}
+                        </span>
                       </p>
                       <a
                         className="k-ev-btn"
@@ -1919,38 +1934,6 @@ function Index() {
                 </article>
               </div>
             </section>
-            {/* Videos */}
-            <section
-              className="relative w-full z-10 mt-20 mr-0 mb-0 ml-0 overflow-hidden overflow-x-hidden overflow-y-hidden md:mt-[100px] md:mr-0 md:mb-0 md:ml-0 xl:overflow-visible xl:overflow-x-visible xl:overflow-y-visible"
-              id="video"
-            >
-              <div className="container ml-auto mr-auto max-w-[1440px]! pl-[calc(var(--bs-gutter-x)_*_.5)] pr-[calc(var(--bs-gutter-x)_*_.5)] w-full">
-                <div className="inline-block mb-[45px] w-full">
-                  <h6 className="font-[family-name:Roboto,sans-serif]! text-[14px] font-medium tracking-[4px] leading-[1.2] mt-0 mr-0 mb-1.5 ml-0 p-0 text-center uppercase text-[#a8879c]">
-                    our videos
-                  </h6>
-                  <h1 className="font-[family-name:var(--heading-font)]! font-medium leading-[52px] m-0 p-0 relative text-center w-full text-[#060644] text-[32px] md:text-[52px]">
-                    Our Highlights
-                  </h1>
-                </div>
-                <div className="row flex flex-wrap justify-center! ml-[calc(-.5_*_var(--bs-gutter-x))] mr-[calc(-.5_*_var(--bs-gutter-x))] mt-[calc(-1_*_var(--bs-gutter-y))]">
-                  <div className="flex-none mb-6! mt-(--bs-gutter-y) max-w-full pl-[calc(var(--bs-gutter-x)_*_.5)] pr-[calc(var(--bs-gutter-x)_*_.5)] w-full min-[768px]:flex-none min-[768px]:w-5/6 min-[992px]:flex-none min-[992px]:w-2/3">
-                    <div className="bg-none [background-position:0%_0%] [background-size:auto_auto] [background-repeat:repeat] [background-origin:padding-box] [background-clip:border-box] [background-attachment:scroll] bg-[#1a1a2e] rounded-[14px] shadow-[0_8px_32px_rgba(0,0,0,0.18)] overflow-hidden pt-[56.25%] relative w-full">
-                      <iframe
-                        className="absolute inset-0 h-full w-full border-0"
-                        id="ytPlayer"
-                        src="https://www.youtube.com/embed/LXPd-S9xV8E?rel=0"
-                        title="Malavika and Prince"
-                        loading="lazy"
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                        referrerPolicy="strict-origin-when-cross-origin"
-                        allowFullScreen
-                      />
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </section>
             <section
               className="rsvp-section-con mt-20 mr-0 mb-0 ml-0 overflow-hidden overflow-x-hidden overflow-y-hidden max-[1024px]:w-full md:mt-[120px] md:mr-0 md:mb-0 md:ml-0 xl:overflow-visible xl:overflow-x-visible xl:overflow-y-visible"
               id="rsvp"
@@ -2105,7 +2088,7 @@ function Index() {
                 </span>
               </div>
               <div className="k-footer-word">Malavika &amp; Prince</div>
-              <p className="k-footer-sub">29 · 01 · 2027 &nbsp;—&nbsp; Kalluvathukkal, Kollam</p>
+              <p className="k-footer-sub">29 · 01 · 2027</p>
               <div className="k-ft-orn">
                 <span />
               </div>
@@ -2128,7 +2111,7 @@ function Index() {
                 </a>
               </div>
               <p className="k-footer-love">
-                With best compliments from Vrijesh &amp; Poppy
+                With best compliments from family and friends
               </p>
             </div>
           </footer>
